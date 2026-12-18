@@ -1,0 +1,204 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "¿Desea eliminar al proveedor %@?" : {
+
+    },
+    "#%lld" : {
+
+    },
+    "%@" : {
+
+    },
+    "%lld" : {
+
+    },
+    "$4.50" : {
+
+    },
+    "All" : {
+
+    },
+    "Amigos" : {
+
+    },
+    "Añadir al carrito" : {
+
+    },
+    "Asistente" : {
+
+    },
+    "Bienvenido a Cafetoloco" : {
+
+    },
+    "Buenos dias" : {
+
+    },
+    "Buscar" : {
+
+    },
+    "Buscar productos..." : {
+
+    },
+    "Café 1" : {
+
+    },
+    "Café 2" : {
+
+    },
+    "Cafe exclusivos" : {
+
+    },
+    "Cancelar" : {
+
+    },
+    "Cantidad" : {
+
+    },
+    "Cargando categorias..." : {
+
+    },
+    "Cargando detalle de producto..." : {
+
+    },
+    "Cargando empleados..." : {
+
+    },
+    "Cargando locales..." : {
+
+    },
+    "Cargando productos..." : {
+
+    },
+    "Cargando Productos..." : {
+
+    },
+    "Cargando proveedores..." : {
+
+    },
+    "Categorias" : {
+
+    },
+    "Centrar mapa" : {
+
+    },
+    "Con hambre para esta noche?" : {
+
+    },
+    "contacto de la empresa" : {
+
+    },
+    "Datos del Proveedor" : {
+
+    },
+    "Desayunos, postres y bebidas para tus mañanas." : {
+
+    },
+    "Descripción" : {
+
+    },
+    "Descripción blabla" : {
+
+    },
+    "Disponible" : {
+
+    },
+    "Editar" : {
+
+    },
+    "Editar Proveedor" : {
+
+    },
+    "Eliminar" : {
+
+    },
+    "Eliminar Proveedor" : {
+
+    },
+    "Empezar" : {
+
+    },
+    "Empleados" : {
+
+    },
+    "Error" : {
+
+    },
+    "Estadísticas" : {
+
+    },
+    "Explorar" : {
+
+    },
+    "Feliz Dia" : {
+
+    },
+    "Guardando" : {
+
+    },
+    "Guardar" : {
+
+    },
+    "Habilitar" : {
+
+    },
+    "Hello, World!" : {
+
+    },
+    "Inicio" : {
+
+    },
+    "Jeremy Garcia" : {
+
+    },
+    "Lo mas consumido" : {
+
+    },
+    "Local" : {
+
+    },
+    "Locales" : {
+
+    },
+    "Lorem ipsum dolor sit amet, consectetur adipiscing elit" : {
+
+    },
+    "Mapa" : {
+
+    },
+    "No disponible" : {
+
+    },
+    "Nombre de la empresa" : {
+
+    },
+    "Nuevo Proveedor" : {
+
+    },
+    "Profile" : {
+
+    },
+    "Proveedores" : {
+
+    },
+    "RUC" : {
+
+    },
+    "S/" : {
+
+    },
+    "telefono de la empresa" : {
+
+    },
+    "Valor" : {
+
+    },
+    "Valoraciones: %@" : {
+
+    },
+    "Ver m[as" : {
+
+    }
+  },
+  "version" : "1.2"
+}
